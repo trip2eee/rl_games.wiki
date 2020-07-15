@@ -9,4 +9,4 @@ The goal is to prevent the ball from falling out of the environment by moving th
 
 ![pong](images/pong.png)
 
-##2. Breakout
+## 2. Breakout
