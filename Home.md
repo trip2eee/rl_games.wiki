@@ -8,8 +8,6 @@ A single player version of pong. A ball falls down and bounces around walls and 
 The goal is to prevent the ball from falling out of the environment by moving the bar at the bottom.
 
 
-Video clip
-
 [![Video Label](images/pong.png)](https://youtu.be/8_pNvmZAv-4)
 
 
