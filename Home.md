@@ -9,6 +9,7 @@ The goal is to prevent the ball from falling out of the environment by moving th
 
 
 Video clip
+
 [![Video Label](images/pong.png)](https://youtu.be/8_pNvmZAv-4)
 
 
